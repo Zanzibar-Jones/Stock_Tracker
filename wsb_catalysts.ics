@@ -3,110 +3,104 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270128
-DESCRIPTION:Apple\nWSB rank: #18\nMentions (24h): 17\nMomentum: down 6\nImplied move: ±9.83%\nATM straddle: $35.25 (exp 2027-02-19)\nHistorical avg: ±4.3% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±9.83%) is 128% above historical avg (±4.3%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$AAPL Earnings — #18 WSB (17 mentions\, down 6)
+DESCRIPTION:Apple\nWSB rank: #13\nMentions (24h): 10\nMomentum: flat\nImplied move: ±9.85%\nATM straddle: $35.3 (exp 2027-02-19)\nHistorical avg: ±4.3% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±9.85%) is 129% above historical avg (±4.3%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$AAPL Earnings — #13 WSB (10 mentions\, flat)
 UID:AAPL-earnings-2027-01-28@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270203
-DESCRIPTION:Allstate\nWSB rank: #23\nMentions (24h): 12\nMomentum: up 8\nImplied move: ±12.57%\nATM straddle: $34.25 (exp 2027-03-19)\nHistorical avg: ±3.5% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±12.57%) is 264% above historical avg (±3.5%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$ALL Earnings — #23 WSB (12 mentions\, up 8)
-UID:ALL-earnings-2027-02-03@wsb-tracker
+DTSTART;VALUE=DATE:20270218
+DESCRIPTION:Visteon\nWSB rank: #23\nMentions (24h): 6\nMomentum: up 177\nImplied move: ±11.88%\nATM straddle: $9.85 (exp 2027-03-19)\nHistorical avg: ±9.2% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±11.88%) is 29% above historical avg (±9.2%\, last 4). Market pricing more vol than typical.\nSuggested: Put credit spread (sell premium\, bullish bias)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$VC Earnings — #23 WSB (6 mentions\, up 177)
+UID:VC-earnings-2027-02-18@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270202
-DESCRIPTION:AMD\nWSB rank: #6\nMentions (24h): 46\nMomentum: flat\nImplied move: ±28.25%\nATM straddle: $119.92 (exp 2027-02-19)\nHistorical avg: ±11.8% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±28.25%) is 139% above historical avg (±11.8%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$AMD Earnings — #6 WSB (46 mentions\, flat)
+DESCRIPTION:AMD\nWSB rank: #3\nMentions (24h): 23\nMomentum: up 3\nImplied move: ±28.27%\nATM straddle: $120.02 (exp 2027-02-19)\nHistorical avg: ±11.8% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±28.27%) is 139% above historical avg (±11.8%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$AMD Earnings — #3 WSB (23 mentions\, up 3)
 UID:AMD-earnings-2027-02-02@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270208
-DESCRIPTION:Pluralsight\nWSB rank: #13\nMentions (24h): 26\nMomentum: up 51\nImplied move: ±21.44%\nATM straddle: $7.15 (exp 2027-02-19)\nHistorical avg: ±2.7% (last 3)\n\nVERDICT: Premium expensive\nImplied move (±21.44%) is 706% above historical avg (±2.7%\, last 3). Market pricing more vol than typical.\nSuggested: Put credit spread (sell premium\, bullish bias)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$PS Earnings — #13 WSB (26 mentions\, up 51)
+DESCRIPTION:Pluralsight\nWSB rank: #24\nMentions (24h): 6\nMomentum: down 15\nImplied move: ±21.44%\nATM straddle: $7.15 (exp 2027-02-19)\nHistorical avg: ±2.7% (last 3)\n\nVERDICT: Premium expensive\nImplied move (±21.44%) is 706% above historical avg (±2.7%\, last 3). Market pricing more vol than typical.\nSuggested: Call credit spread (sell premium\, bearish bias)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$PS Earnings — #24 WSB (6 mentions\, down 15)
 UID:PS-earnings-2027-02-08@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270203
-DESCRIPTION:Alphabet (Google)\nWSB rank: #12\nMentions (24h): 27\nMomentum: up 3\nImplied move: ±15.45%\nATM straddle: $42.48 (exp 2027-02-19)\nHistorical avg: ±8.1% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±15.45%) is 90% above historical avg (±8.1%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$GOOGL Earnings — #12 WSB (27 mentions\, up 3)
-UID:GOOGL-earnings-2027-02-03@wsb-tracker
+DTSTART;VALUE=DATE:20270218
+DESCRIPTION:Chemours\nWSB rank: #20\nMentions (24h): 7\nMomentum: up 222\nImplied move: ±33.87%\nATM straddle: $4.0 (exp 2027-04-16)\nHistorical avg: ±12.6% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±33.87%) is 169% above historical avg (±12.6%\, last 4). Market pricing more vol than typical.\nSuggested: Put credit spread (sell premium\, bullish bias)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$CC Earnings — #20 WSB (7 mentions\, up 222)
+UID:CC-earnings-2027-02-18@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270202
-DESCRIPTION:Gartner\nWSB rank: #22\nMentions (24h): 12\nMomentum: down 5\nImplied move: ±21.09%\nATM straddle: $39.35 (exp 2027-03-19)\nHistorical avg: ±14.8% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±21.09%) is 42% above historical avg (±14.8%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$IT Earnings — #22 WSB (12 mentions\, down 5)
+DESCRIPTION:Gartner\nWSB rank: #18\nMentions (24h): 7\nMomentum: flat\nImplied move: ±21.12%\nATM straddle: $39.4 (exp 2027-03-19)\nHistorical avg: ±14.8% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±21.12%) is 43% above historical avg (±14.8%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$IT Earnings — #18 WSB (7 mentions\, flat)
 UID:IT-earnings-2027-02-02@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270209
-DESCRIPTION:Take 2 Interactive\nWSB rank: #25\nMentions (24h): 10\nMomentum: up 53\nImplied move: ±20.48%\nATM straddle: $47.15 (exp 2027-03-19)\nHistorical avg: ±6.7% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±20.48%) is 204% above historical avg (±6.7%\, last 4). Market pricing more vol than typical.\nSuggested: Put credit spread (sell premium\, bullish bias)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$TTWO Earnings — #25 WSB (10 mentions\, up 53)
-UID:TTWO-earnings-2027-02-09@wsb-tracker
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270216
-DESCRIPTION:DTE Energy\nWSB rank: #8\nMentions (24h): 42\nMomentum: down 1\nImplied move: ±7.65%\nATM straddle: $10.55 (exp 2027-04-16)\nHistorical avg: ±1.8% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±7.65%) is 331% above historical avg (±1.8%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$DTE Earnings — #8 WSB (42 mentions\, down 1)
+DESCRIPTION:DTE Energy\nWSB rank: #9\nMentions (24h): 12\nMomentum: down 2\nImplied move: ±7.65%\nATM straddle: $10.55 (exp 2027-04-16)\nHistorical avg: ±1.8% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±7.65%) is 331% above historical avg (±1.8%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$DTE Earnings — #9 WSB (12 mentions\, down 2)
 UID:DTE-earnings-2027-02-16@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270211
-DESCRIPTION:Nebius Group\nWSB rank: #11\nMentions (24h): 28\nMomentum: up 5\nImplied move: ±43.93%\nATM straddle: $39.3 (exp 2027-02-19)\nHistorical avg: ±22.8% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±43.93%) is 93% above historical avg (±22.8%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$NBIS Earnings — #11 WSB (28 mentions\, up 5)
-UID:NBIS-earnings-2027-02-11@wsb-tracker
+DTSTART;VALUE=DATE:20270204
+DESCRIPTION:MicroStrategy\nWSB rank: #14\nMentions (24h): 10\nMomentum: up 15\nImplied move: ±39.94%\nATM straddle: $32.6 (exp 2027-03-19)\nHistorical avg: ±4.1% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±39.94%) is 880% above historical avg (±4.1%\, last 4). Market pricing more vol than typical.\nSuggested: Put credit spread (sell premium\, bullish bias)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$MSTR Earnings — #14 WSB (10 mentions\, up 15)
+UID:MSTR-earnings-2027-02-04@wsb-tracker
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270217
+DESCRIPTION:Neenah\nWSB rank: #5\nMentions (24h): 20\nMomentum: up 91\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$NP Earnings — #5 WSB (20 mentions\, up 91)
+UID:NP-earnings-2027-02-17@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270127
-DESCRIPTION:Microsoft\nWSB rank: #15\nMentions (24h): 20\nMomentum: up 60\nImplied move: ±13.57%\nATM straddle: $66.9 (exp 2027-02-19)\nHistorical avg: ±7.4% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±13.57%) is 83% above historical avg (±7.4%\, last 4). Market pricing more vol than typical.\nSuggested: Put credit spread (sell premium\, bullish bias)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$MSFT Earnings — #15 WSB (20 mentions\, up 60)
-UID:MSFT-earnings-2027-01-27@wsb-tracker
+DESCRIPTION:ASML\nWSB rank: #8\nMentions (24h): 13\nMomentum: up 26\nImplied move: ±19.57%\nATM straddle: $259.4 (exp 2027-02-19)\nHistorical avg: ±1.7% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±19.57%) is 1081% above historical avg (±1.7%\, last 4). Market pricing more vol than typical.\nSuggested: Put credit spread (sell premium\, bullish bias)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$ASML Earnings — #8 WSB (13 mentions\, up 26)
+UID:ASML-earnings-2027-01-27@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270216
-DESCRIPTION:Energy Transfer Partners\nWSB rank: #14\nMentions (24h): 21\nMomentum: up 6\nImplied move: ±9.63%\nATM straddle: $1.82 (exp 2027-03-19)\nHistorical avg: ±4.3% (last 1)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$ET Earnings — #14 WSB (21 mentions\, up 6)
-UID:ET-earnings-2027-02-16@wsb-tracker
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270203
-DESCRIPTION:Alphabet (Google)\nWSB rank: #10\nMentions (24h): 30\nMomentum: up 18\nImplied move: ±15.4%\nATM straddle: $41.95 (exp 2027-02-19)\nHistorical avg: ±7.9% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±15.4%) is 95% above historical avg (±7.9%\, last 4). Market pricing more vol than typical.\nSuggested: Put credit spread (sell premium\, bullish bias)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$GOOG Earnings — #10 WSB (30 mentions\, up 18)
-UID:GOOG-earnings-2027-02-03@wsb-tracker
+DTSTART;VALUE=DATE:20270211
+DESCRIPTION:Nebius Group\nWSB rank: #17\nMentions (24h): 8\nMomentum: down 6\nImplied move: ±43.9%\nATM straddle: $39.28 (exp 2027-02-19)\nHistorical avg: ±22.8% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±43.9%) is 93% above historical avg (±22.8%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$NBIS Earnings — #17 WSB (8 mentions\, down 6)
+UID:NBIS-earnings-2027-02-11@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270210
-DESCRIPTION:Antero Midstream\nWSB rank: #19\nMentions (24h): 16\nMomentum: up 3\nImplied move: ±11.58%\nATM straddle: $2.4 (exp 2027-03-19)\nHistorical avg: ±2.3% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±11.58%) is 396% above historical avg (±2.3%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$AM Earnings — #19 WSB (16 mentions\, up 3)
+DESCRIPTION:Antero Midstream\nWSB rank: #25\nMentions (24h): 6\nMomentum: down 2\nImplied move: ±11.58%\nATM straddle: $2.4 (exp 2027-03-19)\nHistorical avg: ±2.3% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±11.58%) is 396% above historical avg (±2.3%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$AM Earnings — #25 WSB (6 mentions\, down 2)
 UID:AM-earnings-2027-02-10@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270128
-DESCRIPTION:SAP\nWSB rank: #17\nMentions (24h): 17\nMomentum: NEW\nImplied move: ±16.45%\nATM straddle: $35.15 (exp 2027-03-19)\nHistorical avg: ±5.9% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±16.45%) is 178% above historical avg (±5.9%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$SAP Earnings — #17 WSB (17 mentions\, NEW)
+DESCRIPTION:SAP\nWSB rank: #16\nMentions (24h): 9\nMomentum: up 11\nImplied move: ±16.48%\nATM straddle: $35.2 (exp 2027-03-19)\nHistorical avg: ±5.9% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±16.48%) is 178% above historical avg (±5.9%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$SAP Earnings — #16 WSB (9 mentions\, up 11)
 UID:SAP-earnings-2027-01-28@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270127
-DESCRIPTION:Tesla\nWSB rank: #7\nMentions (24h): 46\nMomentum: up 30\nImplied move: ±18.76%\nATM straddle: $75.03 (exp 2027-02-19)\nHistorical avg: ±5.6% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±18.76%) is 234% above historical avg (±5.6%\, last 4). Market pricing more vol than typical.\nSuggested: Put credit spread (sell premium\, bullish bias)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$TSLA Earnings — #7 WSB (46 mentions\, up 30)
+DESCRIPTION:Tesla\nWSB rank: #22\nMentions (24h): 6\nMomentum: down 12\nImplied move: ±18.66%\nATM straddle: $74.62 (exp 2027-02-19)\nHistorical avg: ±5.6% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±18.66%) is 232% above historical avg (±5.6%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$TSLA Earnings — #22 WSB (6 mentions\, down 12)
 UID:TSLA-earnings-2027-01-27@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270209
-DESCRIPTION:SpaceX\nWSB rank: #20\nMentions (24h): 14\nMomentum: down 10\nImplied move: ±21.78%\nATM straddle: $29.1 (exp 2027-02-19)\nHistorical avg: ±6.6% (last 2)\n\nVERDICT: Premium expensive\nImplied move (±21.78%) is 232% above historical avg (±6.6%\, last 2). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$SPCX Earnings — #20 WSB (14 mentions\, down 10)
+DESCRIPTION:SpaceX\nWSB rank: #10\nMentions (24h): 12\nMomentum: up 16\nImplied move: ±21.8%\nATM straddle: $29.12 (exp 2027-02-19)\nHistorical avg: ±6.6% (last 2)\n\nVERDICT: Premium expensive\nImplied move (±21.8%) is 232% above historical avg (±6.6%\, last 2). Market pricing more vol than typical.\nSuggested: Put credit spread (sell premium\, bullish bias)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$SPCX Earnings — #10 WSB (12 mentions\, up 16)
 UID:SPCX-earnings-2027-02-09@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270215
-DESCRIPTION:Sandisk\nWSB rank: #5\nMentions (24h): 48\nMomentum: up 3\nImplied move: ±38.31%\nATM straddle: $32.7 (exp 2027-02-19)\nHistorical avg: ±12.7% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±38.31%) is 202% above historical avg (±12.7%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$SNDK Earnings — #5 WSB (48 mentions\, up 3)
+DESCRIPTION:Sandisk\nWSB rank: #15\nMentions (24h): 10\nMomentum: down 10\nImplied move: ±38.37%\nATM straddle: $32.75 (exp 2027-02-19)\nHistorical avg: ±12.7% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±38.37%) is 203% above historical avg (±12.7%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$SNDK Earnings — #15 WSB (10 mentions\, down 10)
 UID:SNDK-earnings-2027-02-15@wsb-tracker
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261217
-DESCRIPTION:Micron Technology\nWSB rank: #4\nMentions (24h): 54\nMomentum: flat\nImplied move: ±17.92%\nATM straddle: $115.95 (exp 2026-12-18)\nHistorical avg: ±7.3% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±17.92%) is 146% above historical avg (±7.3%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
-SUMMARY:$MU Earnings — #4 WSB (54 mentions\, flat)
+DESCRIPTION:Micron Technology\nWSB rank: #7\nMentions (24h): 13\nMomentum: down 3\nImplied move: ±17.66%\nATM straddle: $114.25 (exp 2026-12-18)\nHistorical avg: ±7.3% (last 4)\n\nVERDICT: Premium expensive\nImplied move (±17.66%) is 143% above historical avg (±7.3%\, last 4). Market pricing more vol than typical.\nSuggested: Iron condor (sell premium\, neutral)\n\nhttps://apewisdom.io/wallstreetbets/
+SUMMARY:$MU Earnings — #7 WSB (13 mentions\, down 3)
 UID:MU-earnings-2026-12-17@wsb-tracker
 END:VEVENT
 END:VCALENDAR
