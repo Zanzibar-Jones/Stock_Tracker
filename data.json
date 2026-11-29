@@ -1,96 +1,198 @@
 {
-  "generated_at": "2026-11-28T18:40:20.202464+00:00",
+  "generated_at": "2026-11-29T18:59:41.497117+00:00",
   "tickers": [
     {
       "rank": 1,
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "mentions": 72,
-      "rank_change": 0,
-      "momentum_label": "flat",
-      "next_earnings": null,
-      "days_to_earnings": null,
-      "spot": 150.49,
-      "play": null
-    },
-    {
-      "rank": 2,
       "ticker": "SPY",
       "name": "SPDR S&P 500 ETF Trust",
-      "mentions": 58,
-      "rank_change": 0,
-      "momentum_label": "flat",
+      "mentions": 55,
+      "rank_change": 1,
+      "momentum_label": "up 1",
       "next_earnings": null,
       "days_to_earnings": null,
       "spot": 728.32,
       "play": null
     },
     {
+      "rank": 2,
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "mentions": 34,
+      "rank_change": -1,
+      "momentum_label": "down 1",
+      "next_earnings": null,
+      "days_to_earnings": null,
+      "spot": 150.49,
+      "play": null
+    },
+    {
       "rank": 3,
-      "ticker": "AMD",
-      "name": "AMD",
-      "mentions": 23,
-      "rank_change": 3,
-      "momentum_label": "up 3",
-      "next_earnings": "2027-02-02",
-      "days_to_earnings": 66,
-      "spot": 424.54,
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "mentions": 16,
+      "rank_change": 4,
+      "momentum_label": "up 4",
+      "next_earnings": "2026-12-17",
+      "days_to_earnings": 18,
+      "spot": 646.95,
       "play": {
-        "spot": 424.54,
-        "post_earnings_exp": "2027-02-19",
-        "days_post_earnings": 17,
-        "straddle_price": 120.02,
-        "implied_move_pct": 28.27,
-        "atm_iv_pct": 74.62,
+        "spot": 646.95,
+        "post_earnings_exp": "2026-12-18",
+        "days_post_earnings": 1,
+        "straddle_price": 114.25,
+        "implied_move_pct": 17.66,
+        "atm_iv_pct": 94.88,
         "historical_moves": [
           {
-            "date": "2026-11-03",
-            "move_pct": 4.7
+            "date": "2026-09-30",
+            "move_pct": 3.03
           },
           {
-            "date": "2026-08-04",
-            "move_pct": -0.53
+            "date": "2026-06-24",
+            "move_pct": 15.38
           },
           {
-            "date": "2026-05-05",
-            "move_pct": 23.38
+            "date": "2026-03-18",
+            "move_pct": -3.77
           },
           {
-            "date": "2026-02-03",
-            "move_pct": -18.71
+            "date": "2025-12-17",
+            "move_pct": 6.9
           }
         ],
         "verdict": {
           "signal": "sell_premium",
           "label": "Premium expensive",
-          "reason": "Implied move (\u00b128.27%) is 139% above historical avg (\u00b111.8%, last 4). Market pricing more vol than typical.",
+          "reason": "Implied move (\u00b117.66%) is 143% above historical avg (\u00b17.3%, last 4). Market pricing more vol than typical.",
           "suggested": "Iron condor (sell premium, neutral)",
           "confidence": "high",
-          "ratio": 2.39
+          "ratio": 2.43
         }
       }
     },
     {
       "rank": 4,
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "mentions": 15,
+      "rank_change": 12,
+      "momentum_label": "up 12",
+      "next_earnings": "2027-02-11",
+      "days_to_earnings": 74,
+      "spot": 89.46,
+      "play": {
+        "spot": 89.46,
+        "post_earnings_exp": "2027-02-19",
+        "days_post_earnings": 8,
+        "straddle_price": 39.28,
+        "implied_move_pct": 43.9,
+        "atm_iv_pct": 116.52,
+        "historical_moves": [
+          {
+            "date": "2026-11-12",
+            "move_pct": -25.09
+          },
+          {
+            "date": "2026-08-12",
+            "move_pct": 31.99
+          },
+          {
+            "date": "2026-05-13",
+            "move_pct": 23.47
+          },
+          {
+            "date": "2026-02-12",
+            "move_pct": 10.61
+          }
+        ],
+        "verdict": {
+          "signal": "sell_premium",
+          "label": "Premium expensive",
+          "reason": "Implied move (\u00b143.9%) is 93% above historical avg (\u00b122.8%, last 4). Market pricing more vol than typical.",
+          "suggested": "Iron condor (sell premium, neutral)",
+          "confidence": "high",
+          "ratio": 1.93
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "ticker": "DTE",
+      "name": "DTE Energy",
+      "mentions": 12,
+      "rank_change": 4,
+      "momentum_label": "up 4",
+      "next_earnings": "2027-02-16",
+      "days_to_earnings": 79,
+      "spot": 137.9,
+      "play": {
+        "spot": 137.9,
+        "post_earnings_exp": "2027-04-16",
+        "days_post_earnings": 59,
+        "straddle_price": 10.55,
+        "implied_move_pct": 7.65,
+        "atm_iv_pct": 13.27,
+        "historical_moves": [
+          {
+            "date": "2026-11-05",
+            "move_pct": -1.78
+          },
+          {
+            "date": "2026-07-28",
+            "move_pct": -2.52
+          },
+          {
+            "date": "2026-04-30",
+            "move_pct": 1.2
+          },
+          {
+            "date": "2026-02-17",
+            "move_pct": -1.6
+          }
+        ],
+        "verdict": {
+          "signal": "sell_premium",
+          "label": "Premium expensive",
+          "reason": "Implied move (\u00b17.65%) is 331% above historical avg (\u00b11.8%, last 4). Market pricing more vol than typical.",
+          "suggested": "Iron condor (sell premium, neutral)",
+          "confidence": "high",
+          "ratio": 4.31
+        }
+      }
+    },
+    {
+      "rank": 6,
       "ticker": "QQQ",
       "name": "Invesco QQQ ETF",
-      "mentions": 20,
-      "rank_change": -1,
-      "momentum_label": "down 1",
+      "mentions": 12,
+      "rank_change": -3,
+      "momentum_label": "down 3",
       "next_earnings": null,
       "days_to_earnings": null,
       "spot": 650.99,
       "play": null
     },
     {
-      "rank": 5,
+      "rank": 7,
+      "ticker": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "mentions": 11,
+      "rank_change": 7,
+      "momentum_label": "up 7",
+      "next_earnings": null,
+      "days_to_earnings": null,
+      "spot": 669.79,
+      "play": null
+    },
+    {
+      "rank": 8,
       "ticker": "NP",
       "name": "Neenah",
-      "mentions": 20,
-      "rank_change": 91,
-      "momentum_label": "up 91",
+      "mentions": 11,
+      "rank_change": 5,
+      "momentum_label": "up 5",
       "next_earnings": "2027-02-17",
-      "days_to_earnings": 81,
+      "days_to_earnings": 80,
       "spot": 28.51,
       "play": {
         "spot": 28.51,
@@ -121,312 +223,26 @@
       }
     },
     {
-      "rank": 6,
-      "ticker": "SOXL",
-      "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
-      "mentions": 17,
-      "rank_change": 2,
-      "momentum_label": "up 2",
+      "rank": 9,
+      "ticker": "IQ",
+      "name": "iQIYI",
+      "mentions": 10,
+      "rank_change": 20,
+      "momentum_label": "up 20",
       "next_earnings": null,
       "days_to_earnings": null,
-      "spot": 36.57,
+      "spot": 0.5,
       "play": null
-    },
-    {
-      "rank": 7,
-      "ticker": "MU",
-      "name": "Micron Technology",
-      "mentions": 13,
-      "rank_change": -3,
-      "momentum_label": "down 3",
-      "next_earnings": "2026-12-17",
-      "days_to_earnings": 19,
-      "spot": 646.95,
-      "play": {
-        "spot": 646.95,
-        "post_earnings_exp": "2026-12-18",
-        "days_post_earnings": 1,
-        "straddle_price": 114.25,
-        "implied_move_pct": 17.66,
-        "atm_iv_pct": 92.6,
-        "historical_moves": [
-          {
-            "date": "2026-09-30",
-            "move_pct": 3.03
-          },
-          {
-            "date": "2026-06-24",
-            "move_pct": 15.38
-          },
-          {
-            "date": "2026-03-18",
-            "move_pct": -3.77
-          },
-          {
-            "date": "2025-12-17",
-            "move_pct": 6.9
-          }
-        ],
-        "verdict": {
-          "signal": "sell_premium",
-          "label": "Premium expensive",
-          "reason": "Implied move (\u00b117.66%) is 143% above historical avg (\u00b17.3%, last 4). Market pricing more vol than typical.",
-          "suggested": "Iron condor (sell premium, neutral)",
-          "confidence": "high",
-          "ratio": 2.43
-        }
-      }
-    },
-    {
-      "rank": 8,
-      "ticker": "ASML",
-      "name": "ASML",
-      "mentions": 13,
-      "rank_change": 26,
-      "momentum_label": "up 26",
-      "next_earnings": "2027-01-27",
-      "days_to_earnings": 60,
-      "spot": 1325.82,
-      "play": {
-        "spot": 1325.82,
-        "post_earnings_exp": "2027-02-19",
-        "days_post_earnings": 23,
-        "straddle_price": 259.4,
-        "implied_move_pct": 19.57,
-        "atm_iv_pct": 52.32,
-        "historical_moves": [
-          {
-            "date": "2026-10-14",
-            "move_pct": -3.51
-          },
-          {
-            "date": "2026-07-13",
-            "move_pct": -1.21
-          },
-          {
-            "date": "2026-04-14",
-            "move_pct": -1.23
-          },
-          {
-            "date": "2026-01-27",
-            "move_pct": 0.68
-          }
-        ],
-        "verdict": {
-          "signal": "sell_premium",
-          "label": "Premium expensive",
-          "reason": "Implied move (\u00b119.57%) is 1081% above historical avg (\u00b11.7%, last 4). Market pricing more vol than typical.",
-          "suggested": "Put credit spread (sell premium, bullish bias)",
-          "confidence": "high",
-          "ratio": 11.81
-        }
-      }
-    },
-    {
-      "rank": 9,
-      "ticker": "DTE",
-      "name": "DTE Energy",
-      "mentions": 12,
-      "rank_change": -2,
-      "momentum_label": "down 2",
-      "next_earnings": "2027-02-16",
-      "days_to_earnings": 80,
-      "spot": 137.9,
-      "play": {
-        "spot": 137.9,
-        "post_earnings_exp": "2027-04-16",
-        "days_post_earnings": 59,
-        "straddle_price": 10.55,
-        "implied_move_pct": 7.65,
-        "atm_iv_pct": 13.23,
-        "historical_moves": [
-          {
-            "date": "2026-11-05",
-            "move_pct": -1.78
-          },
-          {
-            "date": "2026-07-28",
-            "move_pct": -2.52
-          },
-          {
-            "date": "2026-04-30",
-            "move_pct": 1.2
-          },
-          {
-            "date": "2026-02-17",
-            "move_pct": -1.6
-          }
-        ],
-        "verdict": {
-          "signal": "sell_premium",
-          "label": "Premium expensive",
-          "reason": "Implied move (\u00b17.65%) is 331% above historical avg (\u00b11.8%, last 4). Market pricing more vol than typical.",
-          "suggested": "Iron condor (sell premium, neutral)",
-          "confidence": "high",
-          "ratio": 4.31
-        }
-      }
     },
     {
       "rank": 10,
-      "ticker": "SPCX",
-      "name": "SpaceX",
-      "mentions": 12,
-      "rank_change": 16,
-      "momentum_label": "up 16",
-      "next_earnings": "2027-02-09",
-      "days_to_earnings": 73,
-      "spot": 133.59,
-      "play": {
-        "spot": 133.59,
-        "post_earnings_exp": "2027-02-19",
-        "days_post_earnings": 10,
-        "straddle_price": 29.12,
-        "implied_move_pct": 21.8,
-        "atm_iv_pct": 56.8,
-        "historical_moves": [
-          {
-            "date": "2026-10-20",
-            "move_pct": 7.67
-          },
-          {
-            "date": "2026-08-04",
-            "move_pct": -5.47
-          }
-        ],
-        "verdict": {
-          "signal": "sell_premium",
-          "label": "Premium expensive",
-          "reason": "Implied move (\u00b121.8%) is 232% above historical avg (\u00b16.6%, last 2). Market pricing more vol than typical.",
-          "suggested": "Put credit spread (sell premium, bullish bias)",
-          "confidence": "low",
-          "ratio": 3.32
-        }
-      }
-    },
-    {
-      "rank": 11,
-      "ticker": "VOO",
-      "name": "Vanguard S&P 500 ETF",
-      "mentions": 12,
-      "rank_change": 1,
-      "momentum_label": "up 1",
-      "next_earnings": null,
-      "days_to_earnings": null,
-      "spot": 669.79,
-      "play": null
-    },
-    {
-      "rank": 12,
-      "ticker": "EU",
-      "name": "enCore Energy",
-      "mentions": 12,
-      "rank_change": 57,
-      "momentum_label": "up 57",
-      "next_earnings": null,
-      "days_to_earnings": null,
-      "spot": 0.54,
-      "play": null
-    },
-    {
-      "rank": 13,
-      "ticker": "AAPL",
-      "name": "Apple",
-      "mentions": 10,
-      "rank_change": 0,
-      "momentum_label": "flat",
-      "next_earnings": "2027-01-28",
-      "days_to_earnings": 61,
-      "spot": 358.54,
-      "play": {
-        "spot": 358.54,
-        "post_earnings_exp": "2027-02-19",
-        "days_post_earnings": 22,
-        "straddle_price": 35.3,
-        "implied_move_pct": 9.85,
-        "atm_iv_pct": 26.44,
-        "historical_moves": [
-          {
-            "date": "2026-11-02",
-            "move_pct": -3.69
-          },
-          {
-            "date": "2026-07-30",
-            "move_pct": -8.66
-          },
-          {
-            "date": "2026-04-30",
-            "move_pct": 3.69
-          },
-          {
-            "date": "2026-01-29",
-            "move_pct": 1.19
-          }
-        ],
-        "verdict": {
-          "signal": "sell_premium",
-          "label": "Premium expensive",
-          "reason": "Implied move (\u00b19.85%) is 129% above historical avg (\u00b14.3%, last 4). Market pricing more vol than typical.",
-          "suggested": "Iron condor (sell premium, neutral)",
-          "confidence": "high",
-          "ratio": 2.29
-        }
-      }
-    },
-    {
-      "rank": 14,
-      "ticker": "MSTR",
-      "name": "MicroStrategy",
-      "mentions": 10,
-      "rank_change": 15,
-      "momentum_label": "up 15",
-      "next_earnings": "2027-02-04",
-      "days_to_earnings": 68,
-      "spot": 81.62,
-      "play": {
-        "spot": 81.62,
-        "post_earnings_exp": "2027-03-19",
-        "days_post_earnings": 43,
-        "straddle_price": 32.6,
-        "implied_move_pct": 39.94,
-        "atm_iv_pct": 92.2,
-        "historical_moves": [
-          {
-            "date": "2026-10-29",
-            "move_pct": -10.09
-          },
-          {
-            "date": "2026-07-30",
-            "move_pct": -0.05
-          },
-          {
-            "date": "2026-05-05",
-            "move_pct": 1.64
-          },
-          {
-            "date": "2026-02-05",
-            "move_pct": 4.52
-          }
-        ],
-        "verdict": {
-          "signal": "sell_premium",
-          "label": "Premium expensive",
-          "reason": "Implied move (\u00b139.94%) is 880% above historical avg (\u00b14.1%, last 4). Market pricing more vol than typical.",
-          "suggested": "Put credit spread (sell premium, bullish bias)",
-          "confidence": "high",
-          "ratio": 9.8
-        }
-      }
-    },
-    {
-      "rank": 15,
       "ticker": "SNDK",
       "name": "Sandisk",
       "mentions": 10,
-      "rank_change": -10,
-      "momentum_label": "down 10",
+      "rank_change": -4,
+      "momentum_label": "down 4",
       "next_earnings": "2027-02-15",
-      "days_to_earnings": 79,
+      "days_to_earnings": 78,
       "spot": 85.36,
       "play": {
         "spot": 85.36,
@@ -434,7 +250,7 @@
         "days_post_earnings": 4,
         "straddle_price": 32.75,
         "implied_move_pct": 38.37,
-        "atm_iv_pct": 101.43,
+        "atm_iv_pct": 102.05,
         "historical_moves": [
           {
             "date": "2026-10-29",
@@ -464,218 +280,312 @@
       }
     },
     {
-      "rank": 16,
-      "ticker": "SAP",
-      "name": "SAP",
+      "rank": 11,
+      "ticker": "SPCX",
+      "name": "SpaceX",
       "mentions": 9,
-      "rank_change": 11,
-      "momentum_label": "up 11",
-      "next_earnings": "2027-01-28",
-      "days_to_earnings": 61,
-      "spot": 213.65,
+      "rank_change": 0,
+      "momentum_label": "flat",
+      "next_earnings": "2027-02-09",
+      "days_to_earnings": 72,
+      "spot": 133.59,
       "play": {
-        "spot": 213.65,
-        "post_earnings_exp": "2027-03-19",
-        "days_post_earnings": 50,
-        "straddle_price": 35.2,
-        "implied_move_pct": 16.48,
-        "atm_iv_pct": 38.29,
+        "spot": 133.59,
+        "post_earnings_exp": "2027-02-19",
+        "days_post_earnings": 10,
+        "straddle_price": 29.12,
+        "implied_move_pct": 21.8,
+        "atm_iv_pct": 57.14,
         "historical_moves": [
           {
             "date": "2026-10-20",
-            "move_pct": 2.96
+            "move_pct": 7.67
           },
           {
-            "date": "2026-07-22",
-            "move_pct": -5.16
-          },
-          {
-            "date": "2026-04-23",
-            "move_pct": 0.71
-          },
-          {
-            "date": "2026-01-29",
-            "move_pct": -14.85
+            "date": "2026-08-04",
+            "move_pct": -5.47
           }
         ],
         "verdict": {
           "signal": "sell_premium",
           "label": "Premium expensive",
-          "reason": "Implied move (\u00b116.48%) is 178% above historical avg (\u00b15.9%, last 4). Market pricing more vol than typical.",
+          "reason": "Implied move (\u00b121.8%) is 232% above historical avg (\u00b16.6%, last 2). Market pricing more vol than typical.",
+          "suggested": "Iron condor (sell premium, neutral)",
+          "confidence": "low",
+          "ratio": 3.32
+        }
+      }
+    },
+    {
+      "rank": 12,
+      "ticker": "EU",
+      "name": "enCore Energy",
+      "mentions": 9,
+      "rank_change": 9,
+      "momentum_label": "up 9",
+      "next_earnings": null,
+      "days_to_earnings": null,
+      "spot": 0.54,
+      "play": null
+    },
+    {
+      "rank": 13,
+      "ticker": "SOXL",
+      "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+      "mentions": 8,
+      "rank_change": -3,
+      "momentum_label": "down 3",
+      "next_earnings": null,
+      "days_to_earnings": null,
+      "spot": 36.57,
+      "play": null
+    },
+    {
+      "rank": 14,
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "mentions": 8,
+      "rank_change": 10,
+      "momentum_label": "up 10",
+      "next_earnings": "2027-02-04",
+      "days_to_earnings": 67,
+      "spot": 81.62,
+      "play": {
+        "spot": 81.62,
+        "post_earnings_exp": "2027-03-19",
+        "days_post_earnings": 43,
+        "straddle_price": 32.6,
+        "implied_move_pct": 39.94,
+        "atm_iv_pct": 92.61,
+        "historical_moves": [
+          {
+            "date": "2026-10-29",
+            "move_pct": -10.09
+          },
+          {
+            "date": "2026-07-30",
+            "move_pct": -0.05
+          },
+          {
+            "date": "2026-05-05",
+            "move_pct": 1.64
+          },
+          {
+            "date": "2026-02-05",
+            "move_pct": 4.52
+          }
+        ],
+        "verdict": {
+          "signal": "sell_premium",
+          "label": "Premium expensive",
+          "reason": "Implied move (\u00b139.94%) is 880% above historical avg (\u00b14.1%, last 4). Market pricing more vol than typical.",
           "suggested": "Iron condor (sell premium, neutral)",
           "confidence": "high",
-          "ratio": 2.78
+          "ratio": 9.8
+        }
+      }
+    },
+    {
+      "rank": 15,
+      "ticker": "MAGA",
+      "name": "ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF",
+      "mentions": 7,
+      "rank_change": 27,
+      "momentum_label": "up 27",
+      "next_earnings": null,
+      "days_to_earnings": null,
+      "spot": 56.81,
+      "play": null
+    },
+    {
+      "rank": 16,
+      "ticker": "AMD",
+      "name": "AMD",
+      "mentions": 6,
+      "rank_change": -12,
+      "momentum_label": "down 12",
+      "next_earnings": "2027-02-02",
+      "days_to_earnings": 65,
+      "spot": 424.54,
+      "play": {
+        "spot": 424.54,
+        "post_earnings_exp": "2027-02-19",
+        "days_post_earnings": 17,
+        "straddle_price": 120.02,
+        "implied_move_pct": 28.27,
+        "atm_iv_pct": 75.07,
+        "historical_moves": [
+          {
+            "date": "2026-11-03",
+            "move_pct": 4.7
+          },
+          {
+            "date": "2026-08-04",
+            "move_pct": -0.53
+          },
+          {
+            "date": "2026-05-05",
+            "move_pct": 23.38
+          },
+          {
+            "date": "2026-02-03",
+            "move_pct": -18.71
+          }
+        ],
+        "verdict": {
+          "signal": "sell_premium",
+          "label": "Premium expensive",
+          "reason": "Implied move (\u00b128.27%) is 139% above historical avg (\u00b111.8%, last 4). Market pricing more vol than typical.",
+          "suggested": "Iron condor (sell premium, neutral)",
+          "confidence": "high",
+          "ratio": 2.39
         }
       }
     },
     {
       "rank": 17,
-      "ticker": "NBIS",
-      "name": "Nebius Group",
-      "mentions": 8,
-      "rank_change": -6,
-      "momentum_label": "down 6",
-      "next_earnings": "2027-02-11",
-      "days_to_earnings": 75,
-      "spot": 89.46,
+      "ticker": "AGI",
+      "name": "Alamos Gold",
+      "mentions": 6,
+      "rank_change": 23,
+      "momentum_label": "up 23",
+      "next_earnings": "2027-02-17",
+      "days_to_earnings": 80,
+      "spot": 27.86,
       "play": {
-        "spot": 89.46,
+        "spot": 27.86,
         "post_earnings_exp": "2027-02-19",
-        "days_post_earnings": 8,
-        "straddle_price": 39.28,
-        "implied_move_pct": 43.9,
-        "atm_iv_pct": 115.82,
+        "days_post_earnings": 2,
+        "straddle_price": 5.48,
+        "implied_move_pct": 19.65,
+        "atm_iv_pct": 51.65,
         "historical_moves": [
           {
-            "date": "2026-11-12",
-            "move_pct": -25.09
+            "date": "2026-10-28",
+            "move_pct": -7.54
           },
           {
-            "date": "2026-08-12",
-            "move_pct": 31.99
+            "date": "2026-07-29",
+            "move_pct": -1.35
           },
           {
-            "date": "2026-05-13",
-            "move_pct": 23.47
+            "date": "2026-04-29",
+            "move_pct": -4.24
           },
           {
-            "date": "2026-02-12",
-            "move_pct": 10.61
+            "date": "2026-02-18",
+            "move_pct": 5.89
           }
         ],
         "verdict": {
           "signal": "sell_premium",
           "label": "Premium expensive",
-          "reason": "Implied move (\u00b143.9%) is 93% above historical avg (\u00b122.8%, last 4). Market pricing more vol than typical.",
-          "suggested": "Iron condor (sell premium, neutral)",
+          "reason": "Implied move (\u00b119.65%) is 313% above historical avg (\u00b14.8%, last 4). Market pricing more vol than typical.",
+          "suggested": "Put credit spread (sell premium, bullish bias)",
           "confidence": "high",
-          "ratio": 1.93
+          "ratio": 4.13
         }
       }
     },
     {
       "rank": 18,
-      "ticker": "IT",
-      "name": "Gartner",
-      "mentions": 7,
-      "rank_change": 0,
-      "momentum_label": "flat",
-      "next_earnings": "2027-02-02",
-      "days_to_earnings": 66,
-      "spot": 186.56,
+      "ticker": "GME",
+      "name": "GameStop",
+      "mentions": 6,
+      "rank_change": 36,
+      "momentum_label": "up 36",
+      "next_earnings": "2026-12-08",
+      "days_to_earnings": 9,
+      "spot": 26.34,
       "play": {
-        "spot": 186.56,
-        "post_earnings_exp": "2027-03-19",
-        "days_post_earnings": 45,
-        "straddle_price": 39.4,
-        "implied_move_pct": 21.12,
-        "atm_iv_pct": 49.83,
+        "spot": 26.34,
+        "post_earnings_exp": "2026-12-11",
+        "days_post_earnings": 3,
+        "straddle_price": 2.58,
+        "implied_move_pct": 9.81,
+        "atm_iv_pct": 64.89,
         "historical_moves": [
           {
-            "date": "2026-11-03",
-            "move_pct": -11.93
+            "date": "2026-09-08",
+            "move_pct": 3.81
           },
           {
-            "date": "2026-08-04",
-            "move_pct": 23.02
+            "date": "2026-06-02",
+            "move_pct": 3.84
           },
           {
-            "date": "2026-05-05",
-            "move_pct": 2.26
+            "date": "2025-12-09",
+            "move_pct": -5.27
           },
           {
-            "date": "2026-02-03",
-            "move_pct": -22.02
+            "date": "2025-09-09",
+            "move_pct": 4.95
           }
         ],
         "verdict": {
           "signal": "sell_premium",
           "label": "Premium expensive",
-          "reason": "Implied move (\u00b121.12%) is 43% above historical avg (\u00b114.8%, last 4). Market pricing more vol than typical.",
-          "suggested": "Iron condor (sell premium, neutral)",
+          "reason": "Implied move (\u00b19.81%) is 120% above historical avg (\u00b14.5%, last 4). Market pricing more vol than typical.",
+          "suggested": "Put credit spread (sell premium, bullish bias)",
           "confidence": "high",
-          "ratio": 1.43
+          "ratio": 2.2
         }
       }
     },
     {
       "rank": 19,
-      "ticker": "IQ",
-      "name": "iQIYI",
-      "mentions": 7,
-      "rank_change": 2,
-      "momentum_label": "up 2",
-      "next_earnings": null,
-      "days_to_earnings": null,
-      "spot": 0.5,
-      "play": null
-    },
-    {
-      "rank": 20,
-      "ticker": "CC",
-      "name": "Chemours",
-      "mentions": 7,
-      "rank_change": 222,
-      "momentum_label": "up 222",
-      "next_earnings": "2027-02-18",
-      "days_to_earnings": 82,
-      "spot": 11.81,
+      "ticker": "AAPL",
+      "name": "Apple",
+      "mentions": 5,
+      "rank_change": -4,
+      "momentum_label": "down 4",
+      "next_earnings": "2027-01-28",
+      "days_to_earnings": 60,
+      "spot": 358.54,
       "play": {
-        "spot": 11.81,
-        "post_earnings_exp": "2027-04-16",
-        "days_post_earnings": 57,
-        "straddle_price": 4.0,
-        "implied_move_pct": 33.87,
-        "atm_iv_pct": 68.48,
+        "spot": 358.54,
+        "post_earnings_exp": "2027-02-19",
+        "days_post_earnings": 22,
+        "straddle_price": 35.3,
+        "implied_move_pct": 9.85,
+        "atm_iv_pct": 26.6,
         "historical_moves": [
           {
             "date": "2026-11-02",
-            "move_pct": -3.25
+            "move_pct": -3.69
           },
           {
-            "date": "2026-08-04",
-            "move_pct": -14.73
+            "date": "2026-07-30",
+            "move_pct": -8.66
           },
           {
-            "date": "2026-05-05",
-            "move_pct": -13.04
+            "date": "2026-04-30",
+            "move_pct": 3.69
           },
           {
-            "date": "2026-02-19",
-            "move_pct": -19.43
+            "date": "2026-01-29",
+            "move_pct": 1.19
           }
         ],
         "verdict": {
           "signal": "sell_premium",
           "label": "Premium expensive",
-          "reason": "Implied move (\u00b133.87%) is 169% above historical avg (\u00b112.6%, last 4). Market pricing more vol than typical.",
-          "suggested": "Put credit spread (sell premium, bullish bias)",
+          "reason": "Implied move (\u00b19.85%) is 129% above historical avg (\u00b14.3%, last 4). Market pricing more vol than typical.",
+          "suggested": "Iron condor (sell premium, neutral)",
           "confidence": "high",
-          "ratio": 2.69
+          "ratio": 2.29
         }
       }
     },
     {
-      "rank": 21,
-      "ticker": "JUST",
-      "name": "Goldman Sachs ETF Trust - Goldman Sachs Just Us Large Cap Equity ETF",
-      "mentions": 7,
-      "rank_change": 40,
-      "momentum_label": "up 40",
-      "next_earnings": null,
-      "days_to_earnings": null,
-      "spot": 104.17,
-      "play": null
-    },
-    {
-      "rank": 22,
+      "rank": 20,
       "ticker": "TSLA",
       "name": "Tesla",
-      "mentions": 6,
-      "rank_change": -12,
-      "momentum_label": "down 12",
+      "mentions": 5,
+      "rank_change": -15,
+      "momentum_label": "down 15",
       "next_earnings": "2027-01-27",
-      "days_to_earnings": 60,
+      "days_to_earnings": 59,
       "spot": 400.0,
       "play": {
         "spot": 400.0,
@@ -683,7 +593,7 @@
         "days_post_earnings": 23,
         "straddle_price": 74.62,
         "implied_move_pct": 18.66,
-        "atm_iv_pct": 49.15,
+        "atm_iv_pct": 49.45,
         "historical_moves": [
           {
             "date": "2026-10-21",
@@ -706,107 +616,66 @@
           "signal": "sell_premium",
           "label": "Premium expensive",
           "reason": "Implied move (\u00b118.66%) is 232% above historical avg (\u00b15.6%, last 4). Market pricing more vol than typical.",
-          "suggested": "Iron condor (sell premium, neutral)",
+          "suggested": "Call credit spread (sell premium, bearish bias)",
           "confidence": "high",
           "ratio": 3.32
         }
       }
     },
     {
-      "rank": 23,
-      "ticker": "VC",
-      "name": "Visteon",
-      "mentions": 6,
-      "rank_change": 177,
-      "momentum_label": "up 177",
-      "next_earnings": "2027-02-18",
-      "days_to_earnings": 82,
-      "spot": 82.91,
+      "rank": 21,
+      "ticker": "ASML",
+      "name": "ASML",
+      "mentions": 5,
+      "rank_change": -1,
+      "momentum_label": "down 1",
+      "next_earnings": "2027-01-27",
+      "days_to_earnings": 59,
+      "spot": 1325.82,
       "play": {
-        "spot": 82.91,
-        "post_earnings_exp": "2027-03-19",
-        "days_post_earnings": 29,
-        "straddle_price": 9.85,
-        "implied_move_pct": 11.88,
-        "atm_iv_pct": 22.16,
-        "historical_moves": [
-          {
-            "date": "2026-10-22",
-            "move_pct": -9.97
-          },
-          {
-            "date": "2026-07-23",
-            "move_pct": 0.57
-          },
-          {
-            "date": "2026-04-23",
-            "move_pct": 13.7
-          },
-          {
-            "date": "2026-02-19",
-            "move_pct": -12.46
-          }
-        ],
-        "verdict": {
-          "signal": "sell_premium",
-          "label": "Premium expensive",
-          "reason": "Implied move (\u00b111.88%) is 29% above historical avg (\u00b19.2%, last 4). Market pricing more vol than typical.",
-          "suggested": "Put credit spread (sell premium, bullish bias)",
-          "confidence": "high",
-          "ratio": 1.29
-        }
-      }
-    },
-    {
-      "rank": 24,
-      "ticker": "PS",
-      "name": "Pluralsight",
-      "mentions": 6,
-      "rank_change": -15,
-      "momentum_label": "down 15",
-      "next_earnings": "2027-02-08",
-      "days_to_earnings": 72,
-      "spot": 33.35,
-      "play": {
-        "spot": 33.35,
+        "spot": 1325.82,
         "post_earnings_exp": "2027-02-19",
-        "days_post_earnings": 11,
-        "straddle_price": 7.15,
-        "implied_move_pct": 21.44,
-        "atm_iv_pct": 53.88,
+        "days_post_earnings": 23,
+        "straddle_price": 259.4,
+        "implied_move_pct": 19.57,
+        "atm_iv_pct": 52.63,
         "historical_moves": [
           {
-            "date": "2026-11-02",
-            "move_pct": 2.19
+            "date": "2026-10-14",
+            "move_pct": -3.51
           },
           {
-            "date": "2026-08-12",
-            "move_pct": 5.0
+            "date": "2026-07-13",
+            "move_pct": -1.21
           },
           {
-            "date": "2026-06-04",
-            "move_pct": 0.79
+            "date": "2026-04-14",
+            "move_pct": -1.23
+          },
+          {
+            "date": "2026-01-27",
+            "move_pct": 0.68
           }
         ],
         "verdict": {
           "signal": "sell_premium",
           "label": "Premium expensive",
-          "reason": "Implied move (\u00b121.44%) is 706% above historical avg (\u00b12.7%, last 3). Market pricing more vol than typical.",
-          "suggested": "Call credit spread (sell premium, bearish bias)",
-          "confidence": "medium",
-          "ratio": 8.06
+          "reason": "Implied move (\u00b119.57%) is 1081% above historical avg (\u00b11.7%, last 4). Market pricing more vol than typical.",
+          "suggested": "Iron condor (sell premium, neutral)",
+          "confidence": "high",
+          "ratio": 11.81
         }
       }
     },
     {
-      "rank": 25,
+      "rank": 22,
       "ticker": "AM",
       "name": "Antero Midstream",
-      "mentions": 6,
-      "rank_change": -2,
-      "momentum_label": "down 2",
+      "mentions": 5,
+      "rank_change": 1,
+      "momentum_label": "up 1",
       "next_earnings": "2027-02-10",
-      "days_to_earnings": 74,
+      "days_to_earnings": 73,
       "spot": 20.72,
       "play": {
         "spot": 20.72,
@@ -814,7 +683,7 @@
         "days_post_earnings": 37,
         "straddle_price": 2.4,
         "implied_move_pct": 11.58,
-        "atm_iv_pct": 31.4,
+        "atm_iv_pct": 31.54,
         "historical_moves": [
           {
             "date": "2026-10-28",
@@ -840,6 +709,108 @@
           "suggested": "Iron condor (sell premium, neutral)",
           "confidence": "high",
           "ratio": 4.96
+        }
+      }
+    },
+    {
+      "rank": 23,
+      "ticker": "LINK",
+      "name": "Interlink Electronics",
+      "mentions": 5,
+      "rank_change": 453,
+      "momentum_label": "up 453",
+      "next_earnings": null,
+      "days_to_earnings": null,
+      "spot": 2.61,
+      "play": null
+    },
+    {
+      "rank": 24,
+      "ticker": "GOOG",
+      "name": "Alphabet (Google)",
+      "mentions": 4,
+      "rank_change": -16,
+      "momentum_label": "down 16",
+      "next_earnings": "2027-02-03",
+      "days_to_earnings": 66,
+      "spot": 272.44,
+      "play": {
+        "spot": 272.44,
+        "post_earnings_exp": "2027-02-19",
+        "days_post_earnings": 16,
+        "straddle_price": 41.95,
+        "implied_move_pct": 15.4,
+        "atm_iv_pct": 41.84,
+        "historical_moves": [
+          {
+            "date": "2026-10-28",
+            "move_pct": -10.89
+          },
+          {
+            "date": "2026-07-22",
+            "move_pct": -8.04
+          },
+          {
+            "date": "2026-04-29",
+            "move_pct": 9.91
+          },
+          {
+            "date": "2026-02-04",
+            "move_pct": -2.75
+          }
+        ],
+        "verdict": {
+          "signal": "sell_premium",
+          "label": "Premium expensive",
+          "reason": "Implied move (\u00b115.4%) is 95% above historical avg (\u00b17.9%, last 4). Market pricing more vol than typical.",
+          "suggested": "Call credit spread (sell premium, bearish bias)",
+          "confidence": "high",
+          "ratio": 1.95
+        }
+      }
+    },
+    {
+      "rank": 25,
+      "ticker": "IT",
+      "name": "Gartner",
+      "mentions": 4,
+      "rank_change": -3,
+      "momentum_label": "down 3",
+      "next_earnings": "2027-02-02",
+      "days_to_earnings": 65,
+      "spot": 186.56,
+      "play": {
+        "spot": 186.56,
+        "post_earnings_exp": "2027-03-19",
+        "days_post_earnings": 45,
+        "straddle_price": 39.4,
+        "implied_move_pct": 21.12,
+        "atm_iv_pct": 50.05,
+        "historical_moves": [
+          {
+            "date": "2026-11-03",
+            "move_pct": -11.93
+          },
+          {
+            "date": "2026-08-04",
+            "move_pct": 23.02
+          },
+          {
+            "date": "2026-05-05",
+            "move_pct": 2.26
+          },
+          {
+            "date": "2026-02-03",
+            "move_pct": -22.02
+          }
+        ],
+        "verdict": {
+          "signal": "sell_premium",
+          "label": "Premium expensive",
+          "reason": "Implied move (\u00b121.12%) is 43% above historical avg (\u00b114.8%, last 4). Market pricing more vol than typical.",
+          "suggested": "Iron condor (sell premium, neutral)",
+          "confidence": "high",
+          "ratio": 1.43
         }
       }
     }
